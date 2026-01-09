@@ -13,7 +13,7 @@
         <options>
           <option name="title_enabled" value="true">
             <options>
-              <option name="title_text" value="3조_제출본_이재근" />
+              <option name="title_text" value="3조_제출본_이재근_ver2" />
             </options>
           </option>
           <option name="logo_enabled" value="false">
@@ -35,7 +35,7 @@
           </optionlist>
           <option name="time_enabled" value="true">
             <options>
-              <option name="time_format" value="" />
+              <option name="time_format" value="totalelapsed" />
             </options>
           </option>
           <option name="video_enabled" value="false">
@@ -1181,28 +1181,18 @@
   <nav_data>
     <outline>
       <links>
-        <slidelink slideid="_player.6H0FAHUQhxK" displaytext="Untitled Scene" expand="true" type="slide">
+        <slidelink slideid="_player.5mOcDQaMZE0" displaytext="Untitled Scene" expand="true" type="slide">
           <links>
-            <slidelink slideid="_player.6H0FAHUQhxK.6EBifYZ0229" displaytext="Untitled Slide" expand="false" type="slide" />
-            <slidelink slideid="_player.6H0FAHUQhxK.5gRI4CgFOBI" displaytext="Untitled Slide" expand="false" type="slide" />
-            <slidelink slideid="_player.6H0FAHUQhxK.6M3bCfL1wwt" displaytext="Untitled Slide" expand="false" type="slide" />
-            <slidelink slideid="_player.6H0FAHUQhxK.5qKioZY2s8p" displaytext="Untitled Slide" expand="false" type="slide" />
-            <slidelink slideid="_player.6H0FAHUQhxK.6BDIJzoagI1" displaytext="Untitled Slide" expand="false" type="slide" />
-          </links>
-        </slidelink>
-        <slidelink slideid="_player.5angPUXAEUg" displaytext="Untitled Scene" expand="true" type="slide">
-          <links>
-            <slidelink slideid="_player.5angPUXAEUg.6W06iVhTdMy" displaytext="Untitled Slide" expand="false" type="slide" />
-          </links>
-        </slidelink>
-        <slidelink slideid="_player.5quu6x8omHi" displaytext="Untitled Scene" expand="true" type="slide">
-          <links>
-            <slidelink slideid="_player.5quu6x8omHi.6L9Dcs7V6gB" displaytext="Untitled Slide" expand="false" type="slide" />
-            <slidelink slideid="_player.5quu6x8omHi.5XOGrwTYNfh" displaytext="축구선수 크리스티아누 호날두의 국적은 대한민국이다." expand="false" type="slide" />
-            <slidelink slideid="_player.5quu6x8omHi.6CzDSzfFXwd" displaytext="세계 최고의 축구선수는?&#xA;힌트: 리오넬 OO" expand="false" type="slide" />
-            <slidelink slideid="_player.5quu6x8omHi.6MgipQA683J" displaytext="이떙땡 선생님의 취미는 무엇일까요?" expand="false" type="slide" />
-            <slidelink slideid="_player.5quu6x8omHi.62Hh4p2LHCt" displaytext="1+1은 무엇일까요?(두 개 고르시오)" expand="false" type="slide" />
-            <slidelink slideid="_player.5quu6x8omHi.6hSQ9SKVWjj" displaytext="고생하셨습니다" expand="false" type="slide" />
+            <slidelink slideid="_player.5mOcDQaMZE0.5nfEFI0IZ9Y" displaytext="Untitled Slide" expand="false" type="slide" />
+            <slidelink slideid="_player.5mOcDQaMZE0.5h37nnAFw4H" displaytext="세계 최고의 축구선수는?&#xA;힌트: 리오넬 OO" expand="false" type="slide" />
+            <slidelink slideid="_player.5mOcDQaMZE0.5nJasCHXvqI" displaytext="이떙땡 선생님의 취미는 무엇일까요?" expand="false" type="slide" />
+            <slidelink slideid="_player.5mOcDQaMZE0.5eaqtQKy0dY" displaytext="1+1은 무엇일까요?(두 개 고르시오)" expand="false" type="slide" />
+            <slidelink slideid="_player.5mOcDQaMZE0.6OBplOmy6jn" displaytext="흑백요리사 시즌 1 우승자는 누구인가요?" expand="false" type="slide" />
+            <slidelink slideid="_player.5mOcDQaMZE0.6132kavOwZn" displaytext="알맞게 고르세요" expand="false" type="slide" />
+            <slidelink slideid="_player.5mOcDQaMZE0.6ePFob3p9V4" displaytext="10 이하의 짝수를 쓰시오" expand="false" type="slide" />
+            <slidelink slideid="_player.5mOcDQaMZE0.6MTpIsgZknv" displaytext="도널드 트럼프(당시 대통령 선거 후보)가 총을 맞은 부위는?&#xD;맞았어야 할 부위 말고 진짜 맞은 부위;;" expand="false" type="slide" />
+            <slidelink slideid="_player.5mOcDQaMZE0.5km8CSOoIs0" displaytext="고생하셨습니다" expand="false" type="slide" />
+            <slidelink slideid="_player.5mOcDQaMZE0.6kW4hBIUApj" displaytext="축구선수 크리스티아누 호날두의 국적은 대한민국이다." expand="false" type="slide" />
           </links>
         </slidelink>
       </links>
